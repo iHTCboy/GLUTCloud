@@ -175,6 +175,7 @@
 		6D9BFED421592F8500A0BABF /* libstdc++.6.0.9.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 6D9BFED321592F8500A0BABF /* libstdc++.6.0.9.tbd */; };
 		6D9BFED521592F8F00A0BABF /* iflyMSC.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6D2C0FF42158F5F900C37783 /* iflyMSC.framework */; };
 		6D9BFF1F21593D2E00A0BABF /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 6D9BFF0F21593D2E00A0BABF /* AppDelegate.m */; };
+		A1B2C3D42F00000300A0BABF /* SceneDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = A1B2C3D42F00000200A0BABF /* SceneDelegate.m */; };
 		6D9BFF2021593D2E00A0BABF /* BaseMapViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 6D9BFF1321593D2E00A0BABF /* BaseMapViewController.m */; };
 		6D9BFF2121593D2E00A0BABF /* BaseNaviViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 6D9BFF1421593D2E00A0BABF /* BaseNaviViewController.m */; };
 		6D9BFF2221593D2E00A0BABF /* AMapCloudPOIDetailViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 6D9BFF1521593D2E00A0BABF /* AMapCloudPOIDetailViewController.m */; };
@@ -473,7 +474,7 @@
 		6D5586701A57D038009AF43D /* libxml2.dylib */ = {isa = PBXFileReference; lastKnownFileType = "compiled.mach-o.dylib"; name = libxml2.dylib; path = usr/lib/libxml2.dylib; sourceTree = SDKROOT; };
 		6D55868D1A57E75D009AF43D /* MyLocationViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = MyLocationViewController.h; sourceTree = "<group>"; };
 		6D55868E1A57E75D009AF43D /* MyLocationViewController.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = MyLocationViewController.m; sourceTree = "<group>"; };
-		6D9BFED321592F8500A0BABF /* libstdc++.6.0.9.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = "libstdc++.6.0.9.tbd"; path = "usr/lib/libstdc++.6.0.9.tbd"; sourceTree = SDKROOT; };
+		6D9BFED321592F8500A0BABF /* libstdc++.6.0.9.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = "libstdc++.6.0.9.tbd"; path = "GLUTCloud/libstdc++.6.0.9.tbd/iPhoneOS/libstdc++.6.0.9.tbd"; sourceTree = SOURCE_ROOT; };
 		6D9BFEE42159380C00A0BABF /* 模拟器的libstdc++.6.0.9.tbd.zip */ = {isa = PBXFileReference; lastKnownFileType = archive.zip; path = "模拟器的libstdc++.6.0.9.tbd.zip"; sourceTree = "<group>"; };
 		6D9BFEE52159380C00A0BABF /* 真机的libstdc++.6.0.9.tbd.zip */ = {isa = PBXFileReference; lastKnownFileType = archive.zip; path = "真机的libstdc++.6.0.9.tbd.zip"; sourceTree = "<group>"; };
 		6D9BFEE62159380C00A0BABF /* Mac--Xcode10_library_not_found_for_-lstdc++_6_0_9.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = "Mac--Xcode10_library_not_found_for_-lstdc++_6_0_9.md"; sourceTree = "<group>"; };
@@ -501,6 +502,8 @@
 		6D9BFF1C21593D2E00A0BABF /* TCButton.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = TCButton.h; sourceTree = "<group>"; };
 		6D9BFF1D21593D2E00A0BABF /* HomeButtonView.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = HomeButtonView.h; sourceTree = "<group>"; };
 		6D9BFF1E21593D2E00A0BABF /* AppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = AppDelegate.h; path = GLUTCloud/Main/AppDelegate.h; sourceTree = SOURCE_ROOT; };
+		A1B2C3D42F00000100A0BABF /* SceneDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = SceneDelegate.h; path = GLUTCloud/Main/SceneDelegate.h; sourceTree = SOURCE_ROOT; };
+		A1B2C3D42F00000200A0BABF /* SceneDelegate.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = SceneDelegate.m; path = GLUTCloud/Main/SceneDelegate.m; sourceTree = SOURCE_ROOT; };
 		6D9BFF2621593D5100A0BABF /* README.md */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = SOURCE_ROOT; };
 		6D9BFF2721593D5100A0BABF /* LICENSE */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = LICENSE; sourceTree = SOURCE_ROOT; };
 		6D9DE04E1A5AC1D4006AA0B6 /* InvertGeoViewController.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = InvertGeoViewController.h; sourceTree = "<group>"; };
@@ -1034,6 +1037,8 @@
 				6D16FA93298E29E8007339B7 /* GLUTCloud-Bridging-Header.h */,
 				6D9BFF1E21593D2E00A0BABF /* AppDelegate.h */,
 				6D9BFF0F21593D2E00A0BABF /* AppDelegate.m */,
+				A1B2C3D42F00000100A0BABF /* SceneDelegate.h */,
+				A1B2C3D42F00000200A0BABF /* SceneDelegate.m */,
 				6D9BFF1021593D2E00A0BABF /* HomeViewController.h */,
 				6D9BFF1821593D2E00A0BABF /* HomeViewController.m */,
 				6DA36F9B2468002700F85598 /* TCSearchResultsVC.h */,
@@ -1428,6 +1433,7 @@
 				6D9BFF2021593D2E00A0BABF /* BaseMapViewController.m in Sources */,
 				6D2C11772158F7D300C37783 /* UIView+Hierarchy.m in Sources */,
 				6D9BFF1F21593D2E00A0BABF /* AppDelegate.m in Sources */,
+				A1B2C3D42F00000300A0BABF /* SceneDelegate.m in Sources */,
 				2251904D1A5A206C0017F716 /* RoadInterDetailViewController.m in Sources */,
 				225190441A5A206C0017F716 /* DiningDeepViewController.m in Sources */,
 				6DC03BC61A54F32B00700EB2 /* ReSelectLocationMapViewController.m in Sources */,
@@ -1554,11 +1560,10 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
-				VALID_ARCHS = "armv7 arm64";
 			};
 			name = Debug;
 		};
@@ -1602,11 +1607,10 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = iphoneos;
 				VALIDATE_PRODUCT = YES;
-				VALID_ARCHS = "armv7 arm64";
 			};
 			name = Release;
 		};
@@ -1618,26 +1622,24 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 2023.02.12;
+				CURRENT_PROJECT_VERSION = 2026.12.03;
 				DEVELOPMENT_TEAM = 28PV6G96R7;
 				ENABLE_BITCODE = NO;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
-					"$(PROJECT_DIR)/GLUTCloud/Extern",
 					"$(PROJECT_DIR)/GLUTCloud/ThirdSDK/FrameWork",
 				);
 				INFOPLIST_FILE = GLUTCloud/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "桂林云图";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.navigation";
-				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
-					"$(PROJECT_DIR)/GLUTCloud/ThirdSDK/BaiduMTJ_iOS_App_V4.5.0",
-					"$(PROJECT_DIR)/GLUTCloud/ThirdSDK/BaiduMTJ_iOS_App_V5.2.0",
 					"$(PROJECT_DIR)/GLUTCloud/ThirdSDK/BaiduMTJ_iOS_App_V5.2.2_18",
+					"$(PROJECT_DIR)/GLUTCloud/libstdc++.6.0.9.tbd/iPhoneOS",
 				);
-				MARKETING_VERSION = 8.1.0;
+				MARKETING_VERSION = 9.0.0;
 				OTHER_LDFLAGS = "-ObjC";
 				PRODUCT_BUNDLE_IDENTIFIER = glutcloud;
 				PRODUCT_NAME = GLUTCloud;
@@ -1658,26 +1660,24 @@
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 2023.02.12;
+				CURRENT_PROJECT_VERSION = 2026.12.03;
 				DEVELOPMENT_TEAM = 28PV6G96R7;
 				ENABLE_BITCODE = NO;
 				FRAMEWORK_SEARCH_PATHS = (
 					"$(inherited)",
-					"$(PROJECT_DIR)/GLUTCloud/Extern",
 					"$(PROJECT_DIR)/GLUTCloud/ThirdSDK/FrameWork",
 				);
 				INFOPLIST_FILE = GLUTCloud/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "桂林云图";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.navigation";
-				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
 				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
 				LIBRARY_SEARCH_PATHS = (
 					"$(inherited)",
-					"$(PROJECT_DIR)/GLUTCloud/ThirdSDK/BaiduMTJ_iOS_App_V4.5.0",
-					"$(PROJECT_DIR)/GLUTCloud/ThirdSDK/BaiduMTJ_iOS_App_V5.2.0",
 					"$(PROJECT_DIR)/GLUTCloud/ThirdSDK/BaiduMTJ_iOS_App_V5.2.2_18",
+					"$(PROJECT_DIR)/GLUTCloud/libstdc++.6.0.9.tbd/iPhoneOS",
 				);
-				MARKETING_VERSION = 8.1.0;
+				MARKETING_VERSION = 9.0.0;
 				OTHER_LDFLAGS = "-ObjC";
 				PRODUCT_BUNDLE_IDENTIFIER = glutcloud;
 				PRODUCT_NAME = GLUTCloud;

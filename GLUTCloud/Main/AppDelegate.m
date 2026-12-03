@@ -110,56 +110,33 @@
     appearance.titleTextAttributes = @{NSForegroundColorAttributeName: UIColor.whiteColor};
     appearance.barTintColor = [appMainColor colorWithAlphaComponent:0.9];
     
-    if (@available(iOS 13.0, *)) {
-        UINavigationBarAppearance * navBarAppearance = [UINavigationBarAppearance new];
-        [navBarAppearance configureWithOpaqueBackground];
-        navBarAppearance.titleTextAttributes = @{NSForegroundColorAttributeName: UIColor.whiteColor};
-        navBarAppearance.largeTitleTextAttributes = @{NSForegroundColorAttributeName: UIColor.whiteColor};
-        navBarAppearance.backgroundColor = [appMainColor colorWithAlphaComponent:0.9];
-        appearance.standardAppearance = navBarAppearance;
-        appearance.scrollEdgeAppearance = navBarAppearance;
-    }
-    
-    [UIApplication.sharedApplication setStatusBarHidden:NO withAnimation:UIStatusBarAnimationNone];
+    UINavigationBarAppearance * navBarAppearance = [UINavigationBarAppearance new];
+    [navBarAppearance configureWithOpaqueBackground];
+    navBarAppearance.titleTextAttributes = @{NSForegroundColorAttributeName: UIColor.whiteColor};
+    navBarAppearance.largeTitleTextAttributes = @{NSForegroundColorAttributeName: UIColor.whiteColor};
+    navBarAppearance.backgroundColor = [appMainColor colorWithAlphaComponent:0.9];
+    appearance.standardAppearance = navBarAppearance;
+    appearance.scrollEdgeAppearance = navBarAppearance;
 }
 
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
 {
-
-    self.window = [[UIWindow alloc] initWithFrame:[[UIScreen mainScreen] bounds]];
-    self.window.backgroundColor = [UIColor whiteColor];
-    
-    application.statusBarHidden = NO;
-    application.statusBarStyle = UIStatusBarStyleLightContent;
-    
     [self setupUI];
     [self configureAPIKey];
     [self configIFlySpeech];
     //百度统计
     [self startBaiduMobStat];
-    
-    
+
     NSString *key = @"CFBundleVersion";
-    
+
     // 取出沙盒中存储的上次使用软件的版本号
     NSUserDefaults *defaults = [NSUserDefaults standardUserDefaults];
     NSString *lastVersion = [defaults stringForKey:key];
-    
+
     // 获得当前软件的版本号
     NSString *currentVersion = [NSBundle mainBundle].infoDictionary[key];
-    if ([currentVersion isEqualToString:lastVersion])
-    {
-        HomeViewController * homeV = [[HomeViewController alloc]init];
-        UINavigationController * nav = [[UINavigationController alloc]initWithRootViewController:homeV];
-        nav.navigationBar.barTintColor = appMainColor;
-        self.window.rootViewController = nav;
-        
-    }
-    else
+    if (![currentVersion isEqualToString:lastVersion])
     { // 新版本
-        
-        //新版本
-        NSUserDefaults * defaults =  [NSUserDefaults standardUserDefaults];
         NSDictionary *glutGPS = [NSDictionary dictionaryWithObjectsAndKeys:
                                  @"25.063461",@"latitude",
                                  @"110.302375",@"longitude",
@@ -174,19 +151,15 @@
         {
           [defaults setBool:NO forKey:@"allSwitchIsOn"];
         }
-        
-        
-        HomeViewController * homeV = [[HomeViewController alloc]init];
-        UINavigationController * nav = [[UINavigationController alloc]initWithRootViewController:homeV];
-        nav.navigationBar.barTintColor = appMainColor;
-        self.window.rootViewController = nav;
     }
-    
-    
-    
-    [self.window makeKeyAndVisible];
-    
+
     return YES;
+}
+
+#pragma mark - UISceneSession Lifecycle
+
+- (UISceneConfiguration *)application:(UIApplication *)application configurationForConnectingSceneSession:(UISceneSession *)connectingSceneSession options:(UISceneConnectionOptions *)options {
+    return [[UISceneConfiguration alloc] initWithName:@"Default Configuration" sessionRole:connectingSceneSession.role];
 }
 
 - (void)applicationWillResignActive:(UIApplication *)application {
